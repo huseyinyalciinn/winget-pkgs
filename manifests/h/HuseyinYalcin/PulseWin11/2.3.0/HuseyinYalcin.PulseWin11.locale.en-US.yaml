@@ -1,0 +1,23 @@
+﻿# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.9.0.schema.json
+
+PackageIdentifier: HuseyinYalcin.PulseWin11
+PackageVersion: 2.3.0
+PackageLocale: en-US
+Publisher: Huseyin Yalcin
+PublisherUrl: https://github.com/huseyinyalciinn
+PublisherSupportUrl: https://github.com/huseyinyalciinn/pulsewin11/issues
+Author: Huseyin Yalcin
+PackageName: PulseWin11
+PackageUrl: https://huseyinyalciinn.github.io/pulsewin11/
+License: MIT
+LicenseUrl: https://github.com/huseyinyalciinn/pulsewin11/blob/main/LICENSE
+ShortDescription: Autonomous 24/7 Windows 11/10 System Booster, Foreground-Safe RAM Cleaner, Battery Wear & C-State Thermal Suite.
+Tags:
+  - windows-11
+  - optimizer
+  - memory-cleaner
+  - battery-health
+  - thermal
+  - security
+ManifestType: defaultLocale
+ManifestVersion: 1.9.0
